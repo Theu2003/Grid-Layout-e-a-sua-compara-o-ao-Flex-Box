@@ -1,0 +1,22 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f4f4f4;
+}
+
+.flex-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+.caixa {
+    background-color: #007bff;
+    color: white;
+    padding: 40px;
+    margin: 10px;
+    border-radius: 10px;
+    width: 150px;
+}
